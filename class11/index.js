@@ -52,7 +52,14 @@ console.log(rest);
 //lihat exercise 4 modifikasi
 
 
-//2.Module
-import {student} from './data.js';
 
-console.log(student);
+//2.Module
+import {student as mahasiswa, numbers as angka} from "./data.js";
+import sayGreetings from "./sayGreetings.js";
+
+console.log(mahasiswa); //student sudah tidak dikenali
+console.log(angka);
+
+ucapkanSalam();
+
+

@@ -5,4 +5,4 @@ export const student = {
 
 let numbers = [1,2,3,4,5];
 
-export {student, numbers};
+export {student, numbers as angka};

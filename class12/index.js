@@ -61,8 +61,22 @@ const newPromise = new Promise ((resolve, reject) => {
 
 //2. async - await
 //Buat dalam function
-(async () => {
-    let result = await newPromise;
-    console.log(result);
-}) ();
+// (async () => {
+//     let result = await newPromise;
+//     console.log(result);
+// }) ();
 
+
+//Test get data API from JSONPlaceholder
+fetch("") 
+  .then((res) => res.json())
+  .then((users) => console.log(users));
+
+
+//mini exercise
+//ubah fetch menggunakan async-await
+const getUsers = async () => {
+    let res = await fetch("")
+    let users = await res.json();
+    console.log(users);
+};
